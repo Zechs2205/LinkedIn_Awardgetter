@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LinkedIn Post Copier (Permission-based)</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <h1>LinkedIn Post Copier</h1>
+    <p class="muted">
+      Opens Chrome, navigates to a person’s LinkedIn Activity page, and collects visible post text.
+      Use only with permission.
+    </p>
+
+    <div class="card">
+      <label for="profileUrl">LinkedIn Profile URL</label>
+      <input id="profileUrl" type="text" placeholder="https://www.linkedin.com/in/username/" />
+
+      <label for="maxPosts">Max posts to collect</label>
+      <input id="maxPosts" type="number" min="1" max="1000" value="100" />
+
+      <div class="buttons">
+        <button id="openBtn">1) Open Chrome + Go to Profile</button>
+        <button id="scrapeBtn">2) Scrape Posts</button>
+        <button id="copyBtn" disabled>Copy All</button>
+        <button id="jsonBtn" disabled>Download JSON</button>
+        <button id="csvBtn" disabled>Download CSV</button>
+        <button id="closeBtn" class="secondary">Close Chrome</button>
+      </div>
+
+      <div id="status" class="status">Ready.</div>
+    </div>
+
+    <div class="card">
+      <h2>Results (<span id="count">0</span>)</h2>
+      <textarea id="output" placeholder="Posts will appear here..."></textarea>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

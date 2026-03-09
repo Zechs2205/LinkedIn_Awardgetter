@@ -1,0 +1,14 @@
+{
+  "name": "linkedin-post-copier",
+  "version": "1.0.0",
+  "description": "Local web app to open Chrome and collect LinkedIn posts from a profile activity page (with permission)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^4.19.2",
+    "playwright": "^1.52.0"
+  }
+}
